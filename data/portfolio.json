@@ -1,0 +1,118 @@
+{
+  "personalInfo": {
+    "fullName": "Joana Andrea L. Palisoc",
+    "title": "Information Technology Student",
+    "tagline": "Aspiring Web Developer and Software Developer",
+    "profileImage": "images/imagesprofile.jpg",
+    "about": "I am an Information Technology 3rd year college student passionate about web development, software development, and technology-driven solutions. I enjoy creating user-friendly applications and continuously improving my technical skills through academic projects and self-learning.",
+    "background": "Currently pursuing a Bachelor of Science in Information Technology and gaining experience in programming, database management, networking, and web development.",
+    "interests": [
+      "Web Development",
+      "Software Development",
+      "Database Design",
+      "Networking",
+      "UI/UX Design"
+    ],
+    "careerGoals": "My goal is to become a professional software developer and contribute to innovative technology solutions that solve real-world problems.",
+    "email": "joanaandrea.palisoc@carsu.edu.ph"
+  },
+
+  "socialLinks": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/aniandrea-dev14/palisoc-joanaandrea-portfolio"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/anne_dreaaaa?cnvx=ZnJyd3A0Yml5d2Ry"
+    },
+    {
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/share/1Mnx1zDetG/"
+    }
+  ],
+
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "items": [
+        "HTML5",
+        "PHP",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Database",
+      "items": [
+        "SQL",
+        "MySQL",
+        "Database Design"
+      ]
+    },
+    {
+      "category": "Tools and Technologies",
+      "items": [
+        "Visual Studio Code",
+        "GitHub",
+        "Microsoft Office"
+      ]
+    }
+  ],
+
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "academicYear": "2024 - Present",
+      "description": "Studying web development, database systems, networking, software engineering, and information systems."
+    }
+  ],
+
+  "projects": [
+    {
+      "title": "Student Information System",
+      "description": "A web-based system for managing student records and information.",
+      "image": "images/student.jpg",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://github.com/yourusername/student-information-system"
+    },
+    {
+      "title": "Library Management System",
+      "description": "A database-driven application for organizing books and tracking borrowing records.",
+      "image": "images/library.jpg",
+      "technologies": [
+        "MySQL",
+        "PHP",
+        "HTML"
+      ],
+      "link": "https://github.com/yourusername/library-management-system"
+    },
+    {
+      "title": "Personal Portfolio Website",
+      "description": "A responsive portfolio website showcasing personal information, projects, and skills.",
+      "image": "images/portfolio.jpg",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON"
+      ],
+      "link": "https://github.com/yourusername/personal-portfolio"
+    },
+    {
+    "title": "Online Enrollment System",
+    "description": "A web application for managing online student enrollment.",
+    "image": "images/enrollment.jpg",
+    "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+    ],
+    "link": "https://github.com/yourusername/enrollment-system"
+}
+  ]
+}
